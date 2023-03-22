@@ -1,1 +1,3 @@
-Welcome to the QuakeSinglePlayer wiki!
+Welcome to the homepage of my singleplayer map for Quake.
+
+* [Theme](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Theme)
