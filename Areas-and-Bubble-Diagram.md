@@ -11,3 +11,7 @@ Your player character is going into an ancient temple in order to retrieve an it
 * Secret room - one melee enemy, pickups
 * Library - multiple ranged, multiple melee
 * Inner protection room - Vore
+
+### Bubble Chart
+
+![](https://i.imgur.com/Vubz8xX.png)
