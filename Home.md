@@ -1,5 +1,6 @@
 Welcome to the homepage of my singleplayer map for Quake.
 
+* [Areas and Bubble Diagram](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Areas-and-Bubble-Diagram)
 * [Theme](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Theme)
 * [Credits](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Credits)
 * [Topdown & Gameplay Walkthrough](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Topdown-&-Gameplay-Walkthrough)
