@@ -5,3 +5,4 @@ Welcome to the homepage of my singleplayer map for Quake.
 * [Credits](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Credits)
 * [Topdown & Gameplay Walkthrough](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Topdown-&-Gameplay-Walkthrough)
 * [Enemies](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Enemies)
+* [Metrics & Enemy Test](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Metrics-and-Enemy-Test-Level)
