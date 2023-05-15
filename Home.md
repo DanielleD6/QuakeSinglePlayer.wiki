@@ -7,3 +7,4 @@ Welcome to the homepage of my singleplayer map for Quake.
 * [Enemies](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Enemies)
 * [Metrics & Enemy Test](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Metrics-and-Enemy-Test-Level)
 * [Playtesting](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Playtesting)
+* [Playtesting 2](https://github.com/DanielleD6/QuakeSinglePlayer/wiki/Playtesting-2)
